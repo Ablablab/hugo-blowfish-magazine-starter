@@ -1,0 +1,83 @@
+colorScheme = "blowfish"
+defaultAppearance = "light"
+autoSwitchAppearance = true
+
+enableA11y = true
+enableSearch = true
+enableCodeCopy = true
+enableStructuredBreadcrumbs = true
+mainSections = ["posts"]
+thumbnailAspectRatio = "1.777"
+highlightCurrentMenuArea = true
+smartTOC = true
+smartTOCHideUnfocusedChildren = true
+
+[header]
+  layout = "fixed-fill-blur"
+
+[footer]
+  showMenu = true
+  showCopyright = true
+  showThemeAttribution = true
+  showAppearanceSwitcher = true
+  showScrollToTop = true
+
+[homepage]
+  layout = "landing"
+  showRecent = true
+  showRecentItems = 9
+  showMoreLink = true
+  showMoreLinkDest = "/posts/"
+  cardView = true
+  cardViewScreenWidth = true
+
+[article]
+  showDate = true
+  showDateUpdated = true
+  showAuthor = true
+  showHero = true
+  heroStyle = "background"
+  layoutBackgroundBlur = true
+  layoutBackgroundHeaderSpace = true
+  showBreadcrumbs = true
+  showHeadingAnchors = true
+  showPagination = true
+  showReadingTime = true
+  showTableOfContents = true
+  showRelatedContent = true
+  relatedContentLimit = 3
+  showTaxonomies = true
+  showSummary = true
+  sharingLinks = ["whatsapp", "telegram", "reddit", "linkedin", "x-twitter", "email"]
+  showZenMode = true
+
+[list]
+  showBreadcrumbs = true
+  showSummary = true
+  showCards = true
+  groupByYear = false
+  cardView = true
+  cardViewScreenWidth = true
+
+[taxonomy]
+  showTermCount = true
+  showBreadcrumbs = true
+  cardView = true
+
+[term]
+  showBreadcrumbs = true
+  groupByYear = false
+  cardView = true
+  cardViewScreenWidth = true
+
+# Decommenta e inserisci il tuo username per il widget floating Buy Me a Coffee:
+# [buymeacoffee]
+#   identifier = "tuo_username"
+#   globalWidget = true
+#   globalWidgetMessage = "Ti è stato utile questo articolo? Offrimi un caffè!"
+#   globalWidgetColor = "#FFDD00"
+#   globalWidgetPosition = "right"
+
+# Decommenta per Google Search Console:
+# [verification]
+#   google = "IL_TUO_CODICE_DI_VERIFICA"

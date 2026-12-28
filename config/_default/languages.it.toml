@@ -1,0 +1,20 @@
+disabled = false
+languageCode = "it"
+languageName = "Italiano"
+weight = 1
+title = "Il Mio Magazine"
+
+[params]
+  displayName = "IT"
+  isoCode = "it"
+  dateFormat = "2 January 2006"
+  description = "Un blog-rivista veloce, gratuito e bilingue basato su Hugo e Blowfish v3."
+  copyright = "© { year } Il Mio Magazine"
+
+  [params.author]
+    name = "Il Tuo Nome"
+    headline = "Guide pratiche, progetti e appunti dal campo"
+    bio = "Una breve bio dell'autore."
+    links = [
+      { github = "https://github.com/" },
+    ]
